@@ -43,6 +43,16 @@
   /* component courses under a professional certificate */
   .cred-parts{flex-basis:100%;display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:-6px;font-size:.88rem;color:var(--muted)}
   .cred-parts a{color:var(--muted)}
+  /* program certificate with many module certificates: modules fold away under the program row */
+  .cred-modules{flex-basis:100%;margin-top:-6px;font-size:.88rem;color:var(--muted)}
+  .cred-modules summary{cursor:pointer;width:max-content;max-width:100%;list-style:none;transition:color .2s ease}
+  .cred-modules summary::-webkit-details-marker{display:none}
+  .cred-modules summary::before{content:"+";display:inline-block;width:1.2em;font-family:var(--font-mono);color:var(--accent)}
+  .cred-modules[open] summary::before{content:"\2212"}
+  .cred-modules summary:hover{color:var(--accent)}
+  .cred-mod-group{margin-top:12px;padding-left:1.2em}
+  .cred-mod-course{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
+  .cred-mod-group .cred-parts{margin-top:0}
 
   /* ---------- card tints ----------
      Two matched pairs (fill + border) drawn from the Ocean palette.
@@ -394,6 +404,54 @@
       </li>
       <li><span class="what">BSc, Physical Education Teaching &amp; Coaching</span><span class="who">University of Athens · 1996–2000</span></li>
       <li><span class="what">In-house Mini MBA, Business Administration</span><span class="who">ALBA Graduate Business School · 2019</span></li>
+      <li>
+        <a class="what" href="https://learn.mit.edu/certificate/program/80d9a425-3a74-4625-b8b5-8bbc7f135147" target="_blank" rel="noopener" title="Verify on MIT Learn">Program Certificate: Universal AI <span aria-hidden="true">↗</span></a><span class="who">MIT Open Learning · Nov 2026</span>
+        <details class="cred-modules">
+          <summary>17 module certificates across 5 courses</summary>
+          <div class="cred-mod-group">
+            <span class="cred-mod-course">Fundamentals of Programming and Machine Learning</span>
+            <span class="cred-parts">
+              <span><a href="https://learn.mit.edu/certificate/course/2da2a74e-59b1-4399-adfb-5134bb9beeb1" target="_blank" rel="noopener" title="Verify on MIT Learn">Introduction to Universal AI <span aria-hidden="true">↗</span></a></span>
+              <span><a href="https://learn.mit.edu/certificate/course/8e146700-ecb5-4306-a4e7-c4519a920dcf" target="_blank" rel="noopener" title="Verify on MIT Learn">Python Coding, Part 1 <span aria-hidden="true">↗</span></a></span>
+              <span><a href="https://learn.mit.edu/certificate/course/654e0aa5-c2b3-4e7c-9828-0c26eed643a4" target="_blank" rel="noopener" title="Verify on MIT Learn">Python Coding, Part 2 <span aria-hidden="true">↗</span></a></span>
+              <span><a href="https://learn.mit.edu/certificate/course/234cf7e8-f310-4366-89df-71cce62227e9" target="_blank" rel="noopener" title="Verify on MIT Learn">Foundations of Data Analytics and Machine Learning <span aria-hidden="true">↗</span></a></span>
+              <span><a href="https://learn.mit.edu/certificate/course/ab147981-71c5-4f25-9754-ed041ec06c0a" target="_blank" rel="noopener" title="Verify on MIT Learn">Supervised and Unsupervised Learning <span aria-hidden="true">↗</span></a></span>
+            </span>
+          </div>
+          <div class="cred-mod-group">
+            <span class="cred-mod-course">Fundamentals of Deep Learning</span>
+            <span class="cred-parts">
+              <span><a href="https://learn.mit.edu/certificate/course/3a418f3b-27c2-42fe-b3aa-2b0835b9d18a" target="_blank" rel="noopener" title="Verify on MIT Learn">Foundations of Neural Networks <span aria-hidden="true">↗</span></a></span>
+              <span><a href="https://learn.mit.edu/certificate/course/655531d7-a466-4dcb-9997-362a7f539c12" target="_blank" rel="noopener" title="Verify on MIT Learn">Hands-on Deep Learning <span aria-hidden="true">↗</span></a></span>
+              <span><a href="https://learn.mit.edu/certificate/course/8e292c34-ee7b-4eaf-bd56-4e5435c669c6" target="_blank" rel="noopener" title="Verify on MIT Learn">Deep Learning and Computer Vision <span aria-hidden="true">↗</span></a></span>
+            </span>
+          </div>
+          <div class="cred-mod-group">
+            <span class="cred-mod-course">Fundamentals of Prescriptive AI and Decision-Making</span>
+            <span class="cred-parts">
+              <span><a href="https://learn.mit.edu/certificate/course/f55db62a-f3d5-4cb0-9c07-3f39b6f31d4c" target="_blank" rel="noopener" title="Verify on MIT Learn">Data-Driven Prescriptive AI <span aria-hidden="true">↗</span></a></span>
+              <span><a href="https://learn.mit.edu/certificate/course/c8553c69-0be0-47ec-a704-39eaaaba80ef" target="_blank" rel="noopener" title="Verify on MIT Learn">Model-Driven Prescriptive AI, Part 1 <span aria-hidden="true">↗</span></a></span>
+              <span><a href="https://learn.mit.edu/certificate/course/574c8577-82c1-472a-9ae6-49307e01d488" target="_blank" rel="noopener" title="Verify on MIT Learn">Model-Driven Prescriptive AI, Part 2 <span aria-hidden="true">↗</span></a></span>
+            </span>
+          </div>
+          <div class="cred-mod-group">
+            <span class="cred-mod-course">Fundamentals of Large Language Models</span>
+            <span class="cred-parts">
+              <span><a href="https://learn.mit.edu/certificate/course/73a16921-0ddd-4f8a-b86e-3d4f04b0807b" target="_blank" rel="noopener" title="Verify on MIT Learn">Large Language Models <span aria-hidden="true">↗</span></a></span>
+              <span><a href="https://learn.mit.edu/certificate/course/30944124-012c-44b8-afcb-c1efd029ae65" target="_blank" rel="noopener" title="Verify on MIT Learn">Generative AI, the Future of Work, and Human Creativity <span aria-hidden="true">↗</span></a></span>
+              <span><a href="https://learn.mit.edu/certificate/course/277ad358-72f8-4eb5-994f-7b228675eb97" target="_blank" rel="noopener" title="Verify on MIT Learn">Multimodal AI <span aria-hidden="true">↗</span></a></span>
+            </span>
+          </div>
+          <div class="cred-mod-group">
+            <span class="cred-mod-course">Fundamentals of Explainability and AI Ethics</span>
+            <span class="cred-parts">
+              <span><a href="https://learn.mit.edu/certificate/course/ed95db5b-e3a4-4935-a48d-80f24564e615" target="_blank" rel="noopener" title="Verify on MIT Learn">LLM-based AI Agents <span aria-hidden="true">↗</span></a></span>
+              <span><a href="https://learn.mit.edu/certificate/course/76919d93-9de8-4cec-bf10-ea81c2be5892" target="_blank" rel="noopener" title="Verify on MIT Learn">Explainability and Fairness <span aria-hidden="true">↗</span></a></span>
+              <span><a href="https://learn.mit.edu/certificate/course/12ad94cd-bfa3-4457-b87e-311e979193b9" target="_blank" rel="noopener" title="Verify on MIT Learn">AI and Ethics <span aria-hidden="true">↗</span></a></span>
+            </span>
+          </div>
+        </details>
+      </li>
       <li>
         <a class="what" href="https://credentials.edx.org/credentials/36972e23c69242b4a1014457bf62cd63/" target="_blank" rel="noopener" title="Verify on edX">Professional Certificate: Computer Science for Python Programming <span aria-hidden="true">↗</span></a><span class="who">HarvardX · Dec 2025</span>
         <span class="cred-parts"><span>Courses:</span>

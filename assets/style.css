@@ -340,3 +340,31 @@ body.depot .btn:hover{background:var(--ink);color:#11161C}
 .social-row a[aria-label="YouTube"]:hover{color:#FF0000}
 .social-row a[aria-label="Facebook"]:hover{color:#1877F2}
 .social-row a[aria-label="Instagram"]:hover{color:#E4405F}
+
+/* ---------- pointer ring (assets/cursor.js) ----------
+   A ring that trails the mouse and a soft glow behind the content.
+   Colours follow --accent / --glow, so the depot turns it red.
+   cursor.js only creates these on mouse/trackpad screens >900px
+   without reduced motion; the system cursor is never hidden. */
+.cursor-ring,.cursor-glow{
+  position:fixed;top:0;left:0;pointer-events:none;border-radius:50%;
+  opacity:0;will-change:transform;
+}
+.cursor-ring{
+  z-index:9999;width:32px;height:32px;margin:-16px 0 0 -16px;
+  border:1.5px solid var(--accent);
+  transition:width .3s cubic-bezier(.16,1,.3,1),height .3s cubic-bezier(.16,1,.3,1),
+             margin .3s cubic-bezier(.16,1,.3,1),background-color .3s ease,opacity .3s ease;
+}
+.cursor-ring.is-hover{width:56px;height:56px;margin:-28px 0 0 -28px;background-color:var(--glow)}
+.cursor-ring.is-down{width:22px;height:22px;margin:-11px 0 0 -11px}
+/* z-index:-1 keeps the glow on the paper, behind text and white cards */
+.cursor-glow{
+  z-index:-1;width:520px;height:520px;margin:-260px 0 0 -260px;
+  background:radial-gradient(circle,var(--glow),transparent 65%);
+  transition:opacity .6s ease;
+}
+body.has-cursor .cursor-ring,body.has-cursor .cursor-glow{opacity:1}
+@media (max-width:900px),(hover:none),(pointer:coarse){
+  .cursor-ring,.cursor-glow{display:none}
+}

@@ -29,6 +29,12 @@
     content:"";position:absolute;right:-10px;bottom:-10px;width:56px;height:56px;
     background:var(--accent);z-index:-1;border-radius:4px;
   }
+  /* portrait: black & white at rest, colour on hover.
+     Mouse/trackpad screens only, so phones and tablets keep the colour photo. */
+  @media (hover:hover) and (pointer:fine){
+    .hero-photo img{filter:grayscale(1);transition:filter .6s ease}
+    .hero-photo:hover img{filter:none}
+  }
   @media (max-width:760px){
     .hero-grid{grid-template-columns:1fr;gap:32px}
     .hero-photo{justify-self:start;max-width:300px}

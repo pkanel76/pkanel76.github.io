@@ -297,6 +297,9 @@ body.depot .btn:hover{background:var(--ink);color:#11161C}
   gap:12px;flex-wrap:wrap;padding-block:16px;
 }
 .site-footer span{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+/* discreet link to the private workspace (public pages only) */
+.site-footer a.footer-link{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-decoration:none;border-bottom:1px solid var(--line);transition:color .2s ease,border-color .2s ease}
+.site-footer a.footer-link:hover,.site-footer a.footer-link:focus-visible{color:var(--accent-deep);border-color:currentColor}
 
 /* ============================================================
    ROUTE LINE — scroll-drawn red line with section stops.

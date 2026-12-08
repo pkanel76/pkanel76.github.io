@@ -4,7 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Panagiotis Kanellopoulos — Innovation Management, ACS Courier &amp; Postal Services</title>
-<meta name="description" content="Panagiotis Kanellopoulos. Innovation Management and AI Ambassador at ACS Courier & Postal Services. Last-mile delivery, out-of-home networks, urban logistics, EU-funded R&D and applied AI — Athens, Greece.">
+<meta name="description" content="Panagiotis Kanellopoulos: Innovation Management and AI Ambassador at ACS Courier &amp; Postal Services. Urban logistics pilots, locker networks, EU R&amp;D and applied AI.">
+<!-- Link previews (LinkedIn, Facebook, messaging apps). Absolute HTTPS URLs; one shared image for all pages. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Panagiotis Kanellopoulos">
+<meta property="og:title" content="Panagiotis Kanellopoulos — Innovation Management, ACS Courier &amp; Postal Services">
+<meta property="og:description" content="Panagiotis Kanellopoulos: Innovation Management and AI Ambassador at ACS Courier &amp; Postal Services. Urban logistics pilots, locker networks, EU R&amp;D and applied AI.">
+<meta property="og:url" content="https://pkanel76.github.io/">
+<meta property="og:image" content="https://pkanel76.github.io/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Panagiotis Kanellopoulos, Innovation Management and AI Ambassador, ACS Courier &amp; Postal Services">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -123,6 +134,35 @@
     .proj:nth-child(4n+1),.proj:nth-child(4n){background:var(--tint-teal);border-color:var(--tint-teal-line)}
   }
 
+  /* ---------- selected work (public, above the tabs) ----------
+     Same tints and type as the project cards. Cards share the row on desktop and stack on phones. */
+  .selected{padding-block:48px 64px;scroll-margin-top:16px}
+  .sel-grid{display:grid;grid-template-columns:1fr;gap:16px}
+  .sel-card{
+    display:flex;flex-direction:column;padding:26px 24px 22px;border-radius:var(--radius);
+    background:var(--tint-teal);border:1px solid var(--tint-teal-line);border-top:3px solid var(--accent);
+  }
+  .sel-card:nth-child(even){background:var(--tint-sand);border-color:var(--tint-sand-line);border-top-color:var(--accent)}
+  .sel-card .proj-photo{max-height:52px}
+  @media (min-width:700px){
+    .sel-grid{grid-template-columns:1fr 1fr}
+    /* two columns: checkerboard (cards 1 and 4 teal, 2 and 3 sand) */
+    .sel-card:nth-child(odd){background:var(--tint-sand);border-color:var(--tint-sand-line);border-top-color:var(--accent)}
+    .sel-card:nth-child(4n+1),.sel-card:nth-child(4n){background:var(--tint-teal);border-color:var(--tint-teal-line);border-top-color:var(--accent)}
+  }
+  .sel-card h3{font-size:1.22rem;line-height:1.25;margin-top:16px}
+  .sel-card p{font-size:.95rem;margin-top:8px}
+  .sel-card .sel-text{color:var(--ink)}
+  .sel-card .sel-role{color:var(--muted)}
+  .sel-label{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-deep);margin-right:6px}
+  .sel-card .proj-links{padding-top:18px}
+  .sel-more{margin-top:20px;font-family:var(--font-mono);font-size:.76rem;letter-spacing:.02em}
+  .sel-more a{color:var(--accent-deep);text-decoration:none;border-bottom:1px solid currentColor}
+  .sel-more a:hover,.sel-more a:focus-visible{color:var(--ink)}
+  /* the line under Focus that keeps personal projects apart from ACS work */
+  .focus-note{margin-top:20px;max-width:70ch;font-size:.93rem}
+  .focus-note strong{font-weight:600;color:var(--ink)}
+
   /* ---------- section tabs ----------
      A horizontal route with four stops. The teal marker travels to the chosen stop.
      The bar only appears when JavaScript runs (html.js); otherwise the sections stack. */
@@ -188,8 +228,7 @@
     <nav class="site-nav" aria-label="Site">
       <a href="index.html" aria-current="page">About</a>
       <a href="publications.html">Publications</a>
-      <a href="dissemination.html">Dissemination</a>
-      <a href="workspace/index.html">Workspace</a>
+      <a href="dissemination.html">Speaking &amp; Media</a>
       <a href="contact.html">Contact</a>
     </nav>
   </div>
@@ -203,17 +242,58 @@
       <div>
         <p class="eyebrow">Athens, GR · Innovation · Last-mile logistics</p>
         <h1>Panagiotis Kanellopoulos</h1>
-        <p class="role">Innovation Management and AI Ambassador at ACS Courier &amp; Postal Services. I connect new logistics models — out-of-home delivery, locker networks, urban logistics pilots — with real operations.</p>
-        <p class="sub">My route here went through more than a decade in medical-sector sales and product management, then ACS corporate sales. So I look at every pilot from two sides at once: does it work operationally, and does it create value for the customer and the business. Outside the day job: agentic AI, Python, blockchain, Web3 and IoT.</p>
+        <p class="role">Innovation Management and AI Ambassador at ACS Courier &amp; Postal Services. I connect new logistics models — out-of-home delivery, locker networks, urban logistics pilots — with real operations, and help ACS teams put AI to practical use in their daily work.</p>
+        <p class="sub">My route here went through more than a decade in medical-sector sales and product management, then ACS corporate sales. So I look at every pilot from two sides at once: does it work operationally, and does it create value for the customer and the business. Outside ACS, personal projects keep me hands-on with Python, AI coding tools and Web3.</p>
         <div class="hero-actions">
           <a class="btn btn-accent" href="contact.html">Get in touch</a>
-          <a class="btn" href="workspace/index.html">Private workspace</a>
+          <a class="btn" href="#selected-work">View selected work</a>
         </div>
       </div>
       <figure class="hero-photo">
         <img src="assets/profile.jpg" alt="Panagiotis Kanellopoulos" width="800" height="1000" fetchpriority="high">
       </figure>
     </div>
+  </section>
+
+  <!-- ============ SELECTED WORK ============
+       Public, always visible, above the tabs. The full portfolio stays in the Projects tab.
+       Each card: the problem, what was tested and what came out (2–3 sentences), the role line,
+       and one link to the most useful public evidence. Facts must match the linked sources. -->
+  <section class="section selected" id="selected-work" aria-labelledby="selected-work-title">
+    <div class="section-head">
+      <p class="eyebrow">Case notes</p>
+      <h2 id="selected-work-title">Selected work</h2>
+    </div>
+    <div class="sel-grid">
+      <article class="sel-card">
+        <div class="proj-head"><img class="proj-logo" src="assets/logos/green-log.png?v=4" alt=""><span class="proj-tag">GREEN-LOG · Athens</span></div>
+        <h3>Two competing couriers, one hub and one electric van</h3>
+        <p class="sel-text">In a congested area of Athens, ACS, FedEx and DAEM (the City of Athens IT company) set up a shared micro-consolidation centre as a local hub for parcels going to smart lockers and home addresses. A white-label electric vehicle shared by ACS and FedEx handled the deliveries, while ACS and AUEB analysed GPS and routing data to optimise routes and quantify the effect on emissions.</p>
+        <p class="sel-role"><span class="sel-label">Role</span>Coordinated the pilot&#8217;s implementation at ACS, which led the Athens Living Lab.</p>
+        <div class="proj-links"><a href="https://greenlog-project.eu/driving-sustainability-transforming-last-mile-delivery-in-athens-through-green-log/" target="_blank" rel="noopener noreferrer">Read the project article <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="sel-card">
+        <div class="proj-head"><img class="proj-logo" src="assets/logos/disco.png" alt=""><span class="proj-tag">DISCO · Thessaloniki</span></div>
+        <h3>Moving a city-centre hub and piloting shared lockers</h3>
+        <p class="sel-text">ACS&#8217;s central Thessaloniki branch sat on Tsimiski Street, a busy city-centre road where its daily operations added to traffic. Within DISCO it moved to under-used space at the TIF-Helexpo grounds to ease pressure on the centre, working with CERTH&#8217;s Hellenic Institute of Transport and the Municipality of Thessaloniki. ACS then operated two shared public parcel lockers in the city, and the pilot showed how strongly each site&#8217;s visibility, access, safety and parking shape their use.</p>
+        <p class="sel-role"><span class="sel-label">Role</span>Coordinated implementation at ACS; co-authored the ICTR 2025 paper on the locker pilot and gave the case&#8217;s finalist pitch for the ALICE Logistics Innovation Award 2026.</p>
+        <div class="proj-links"><a href="https://zenodo.org/records/18693981" target="_blank" rel="noopener noreferrer">Read the locker pilot paper <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="sel-card">
+        <div class="proj-head"><img class="proj-logo proj-photo" src="assets/logos/drone-kos-pserimos.png" alt="The red VTOL drone used for the Kos–Pserimos flight"><span class="proj-tag">Drone delivery · Kos–Pserimos</span></div>
+        <h3>Medical supplies to a remote island, by drone</h3>
+        <p class="sel-text">The pilot tested whether long-range autonomous flights can serve everyday needs such as medical deliveries to remote islands. In September 2023, Quest Group companies ACS and Uni Systems, with Pleiades IoT Innovation Cluster and PROBOTEK, flew medical supplies 12&nbsp;km from Kos to Pserimos in 8&nbsp;minutes: Greece&#8217;s first BVLOS flight for medical supplies licensed by the Hellenic Civil Aviation Authority. The flight later earned Quest Group Gold for impact on local communities at the Hellenic Responsible Business Awards 2024.</p>
+        <p class="sel-role"><span class="sel-label">Role</span>Coordinated implementation at ACS.</p>
+        <div class="proj-links"><a href="https://acscourier.net/en/useful-info/useful-information/acs-news/pilot-flight-of-sending-medical-equipment-by-drone" target="_blank" rel="noopener noreferrer">Read the press release <span aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="sel-card">
+        <div class="proj-head"><span class="proj-tag">Applied AI · ACS</span></div>
+        <h3>Prompt Forge and practical AI tools for ACS teams</h3>
+        <p class="sel-text">Prompt Forge helps colleagues who know what they need from AI but not how to ask for it. Now a Claude skill used across the whole company, it asks about the task first, then writes one self-contained prompt with criteria for checking the answer, following the 4D AI Fluency framework, in Greek or English. Alongside it: internal apps and dashboards, built with AI tools, for practical problems that ACS teams bring to the Innovation Department.</p>
+        <p class="sel-role"><span class="sel-label">Role</span>Designed and built as part of the AI Ambassador role.</p>
+      </article>
+    </div>
+    <p class="sel-more"><a href="#projects">Full project portfolio <span aria-hidden="true">↓</span></a></p>
   </section>
 
   <!-- ============ SECTION TABS ============
@@ -244,9 +324,9 @@
         <p>Horizon Europe and national projects: shaping proposals, coordinating pilots and partners, and delivering on time and in budget — with claims a courier operator can credibly stand behind.</p>
       </article>
       <article class="card">
-        <span class="code">AI</span>
-        <h3>Applied AI &amp; agentic tools</h3>
-        <p>As ACS's AI Ambassador, driving the adoption of AI across the organisation — internal tools, agentic workflows, and hands-on prototypes that bring AI into everyday logistics and innovation work.</p>
+        <span class="code">AI · ACS</span>
+        <h3>Applied AI at ACS</h3>
+        <p>As ACS&#8217;s AI Ambassador: helping teams across the company put AI to work. That includes Prompt Forge, a company-wide Claude skill that turns rough tasks into well-structured prompts, and internal apps and dashboards for practical problems, tested hands-on before wider use.</p>
       </article>
       <article class="card">
         <span class="code">ADOPT</span>
@@ -264,6 +344,7 @@
         <p>Piloting new delivery models in dense city environments — micro-hubs, consolidated flows, low-emission last mile — with Athens as the main testbed.</p>
       </article>
     </div>
+    <p class="muted focus-note"><strong>Outside ACS:</strong> personal projects in Python and with AI coding tools, and an interest in blockchain, Web3 and IoT. These are my own learning projects, kept separate from company work.</p>
   </section>
 
   <!-- ============ PROJECTS ============ -->
@@ -517,6 +598,7 @@
   <div class="wrap">
     <span>PKAN · ATH · 2026</span>
     <span>Built as a working tool, not a brochure.</span>
+    <a class="footer-link" href="workspace/index.html">Private workspace</a>
   </div>
 </footer>
 
@@ -580,7 +662,15 @@
     tabs[n].focus();
     select(ids[n], true);
   });
-  window.addEventListener('hashchange', function () { select(location.hash.slice(1)); });
+  /* Links to a tab (#projects …) open it and scroll to it. Other in-page links,
+     such as #selected-work, leave the open tab alone. */
+  window.addEventListener('hashchange', function () {
+    var h = location.hash.slice(1);
+    if (ids.indexOf(h) < 0) return;
+    select(h);
+    var panel = document.getElementById(h);
+    if (panel) panel.scrollIntoView();
+  });
   window.addEventListener('resize', place);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(place);
 

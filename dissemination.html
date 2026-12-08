@@ -3,7 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dissemination | Panagiotis Kanellopoulos</title>
+<title>Speaking &amp; Media | Panagiotis Kanellopoulos</title>
+<meta name="description" content="Talks, panels, articles and media coverage on last-mile delivery, parcel lockers and urban logistics, including WMX Europe, CIVITAS Forum and ALICE 2026.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Panagiotis Kanellopoulos">
+<meta property="og:title" content="Speaking &amp; Media | Panagiotis Kanellopoulos">
+<meta property="og:description" content="Talks, panels, articles and media coverage on last-mile delivery, parcel lockers and urban logistics, including WMX Europe, CIVITAS Forum and ALICE 2026.">
+<meta property="og:url" content="https://pkanel76.github.io/dissemination.html">
+<meta property="og:image" content="https://pkanel76.github.io/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Panagiotis Kanellopoulos, Innovation Management and AI Ambassador, ACS Courier &amp; Postal Services">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -51,6 +62,22 @@
   /* featured cards: the first is teal, its partner sand; the teal left edge stays */
   .dissem .card--featured{background:var(--tint-teal);border-color:var(--tint-teal-line);border-left-color:var(--accent)}
   .dissem .featured-pair .card--featured:nth-child(even){background:var(--tint-sand);border-color:var(--tint-sand-line);border-left-color:var(--accent)}
+
+  /* ---------- selected appearances: three highlights above the full archive ---------- */
+  .appear-section{padding-block:40px 56px}
+  .appear-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .appear-grid > .card{background:var(--tint-teal);border-color:var(--tint-teal-line);border-top:3px solid var(--accent)}
+  .appear-grid > .card:nth-child(even){background:var(--tint-sand);border-color:var(--tint-sand-line);border-top-color:var(--accent)}
+  .appear .top{flex-direction:column;align-items:flex-start;gap:2px}  /* type and date stacked, so all three cards line up */
+  .appear .feat-event{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+  .appear h3{font-size:1.15rem;line-height:1.25}
+  .appear-label{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-deep);margin-right:6px}
+  .appear .go-row{padding-top:6px;gap:8px 16px}
+  .appear-video{margin-top:20px}
+  .appear-video .go{font-family:var(--font-mono);font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor}
+  /* archive entries linked from the highlights */
+  .dissem .card[id]{scroll-margin-top:24px}
+  .dissem .card:target{outline:2px solid var(--accent);outline-offset:4px}
   /* grids: A = first colour, B = second. A grid sitting right under featured cards starts sand,
      so the same colour never stacks across the two blocks. */
   .dissem .grid{--A:var(--tint-teal);--A-line:var(--tint-teal-line);--B:var(--tint-sand);--B-line:var(--tint-sand-line)}
@@ -77,8 +104,7 @@
     <nav class="site-nav" aria-label="Site">
       <a href="index.html">About</a>
       <a href="publications.html">Publications</a>
-      <a href="dissemination.html" aria-current="page">Dissemination</a>
-      <a href="workspace/index.html">Workspace</a>
+      <a href="dissemination.html" aria-current="page">Speaking &amp; Media</a>
       <a href="contact.html">Contact</a>
     </nav>
   </div>
@@ -89,8 +115,65 @@
 
   <section class="hero" style="padding-block:72px 48px">
     <p class="eyebrow">Public presence</p>
-    <h1 style="font-size:clamp(2rem,4.5vw,3.2rem)">Dissemination</h1>
-    <p class="sub">Talks, articles and coverage: where the work meets the industry. Scientific publications live on their own <a href="publications.html" style="color:var(--accent)">page</a>.</p>
+    <h1 style="font-size:clamp(2rem,4.5vw,3.2rem)">Speaking &amp; Media</h1>
+    <p class="sub">Talks, panels, articles and coverage: where the work meets the industry. Three selected appearances first, then the full archive. Scientific publications live on their own <a href="publications.html" style="color:var(--accent)">page</a>.</p>
+  </section>
+
+  <!-- ============ SELECTED APPEARANCES ============
+       Three highlights. Each: role, topic, quick-look links. WMX Europe 2026 lives only here (its full entry);
+       CIVITAS and ALICE also have full entries in the archive below. -->
+  <section class="section dissem appear-section" id="selected" aria-labelledby="selected-title">
+    <div class="section-head">
+      <p class="eyebrow">Start here</p>
+      <h2 id="selected-title">Selected appearances</h2>
+    </div>
+    <div class="appear-grid">
+      <article class="card appear" id="wmx-2026">
+        <div class="top">
+          <span class="code">Panel</span>
+          <time datetime="2026-06">22–24 Jun 2026 · Athens</time>
+        </div>
+        <p class="feat-event">WMX Europe 2026</p>
+        <h3>Lockers, PUDO and beyond: the full OOH picture</h3>
+        <p><span class="appear-label">Role</span>Panellist representing ACS on locker networks, PUDO points and out-of-home delivery, at the international mail and express industry conference (Grand Hyatt Athens), alongside postal CEOs (CTT, Omniva, Pos Malaysia) and OOH players (Bloq.it, BOX NOW).</p>
+        <div class="go-row">
+          <a class="go" href="https://www.flickr.com/photos/132876195@N06/55363017342/in/album-72177720334442106/" target="_blank" rel="noopener">Photo 1 →</a>
+          <a class="go" href="https://www.flickr.com/photos/132876195@N06/55363959106/in/album-72177720334442106/" target="_blank" rel="noopener">Photo 2 →</a>
+          <a class="go" href="https://www.wmxeurope.com/speakers/" target="_blank" rel="noopener">Speakers →</a>
+          <a class="go" href="https://lnkd.in/p/dgfYcin4" target="_blank" rel="noopener">LinkedIn 1 →</a>
+          <a class="go" href="https://lnkd.in/p/dwZtDiGQ" target="_blank" rel="noopener">LinkedIn 2 →</a>
+        </div>
+      </article>
+      <article class="card appear">
+        <div class="top">
+          <span class="code">Workshop</span>
+          <time datetime="2026-09-17">17 Sep 2026 · Thessaloniki</time>
+        </div>
+        <p class="feat-event">CIVITAS Forum 2026</p>
+        <h3>City–innovation partnerships in action: from research to urban logistics transformation in Thessaloniki</h3>
+        <p><span class="appear-label">Role</span>Speaker for ACS in a workshop built around the DISCO Thessaloniki Living Lab, with the Municipality of Thessaloniki, CERTH/HIT and POLIS.</p>
+        <div class="go-row">
+          <a class="go" href="https://www.b2match.com/e/civitas-2026/sessions/c2Vzc2lvbjoyMjUwODg=" target="_blank" rel="noopener">Programme →</a>
+          <a class="go" href="#civitas-2026">Full entry ↓</a>
+        </div>
+      </article>
+      <article class="card appear">
+        <div class="top">
+          <span class="code">Finalist pitch</span>
+          <time datetime="2026-11-17">17 Nov 2026 · Brussels</time>
+        </div>
+        <p class="feat-event">ALICE Logistics Innovation Summit 2026</p>
+        <h3>ACS&#8217;s DISCO Thessaloniki case, a finalist for the ALICE Logistics Innovation Award</h3>
+        <p><span class="appear-label">Role</span>Gave the one-minute finalist pitch for ACS. The award recognises research and innovation results that reach the market or shape policy.</p>
+        <div class="go-row">
+          <a class="go" href="https://www.etp-logistics.eu/wp-content/uploads/2026/11/ALICE-Summit-17-November-2026-163-scaled.jpg" target="_blank" rel="noopener">Photo →</a>
+          <a class="go" href="#alice-2026">Full entry ↓</a>
+        </div>
+      </article>
+    </div>
+    <!-- VIDEO PLACEHOLDER — no public video of a talk yet. When one exists, uncomment and add the link:
+    <p class="appear-video"><a class="go" href="VIDEO_URL" target="_blank" rel="noopener">Watch the talk →</a></p>
+    -->
   </section>
 
   <section class="hub" aria-label="Sections">
@@ -98,7 +181,7 @@
       <a class="hubcard" href="#talks">
         <div class="hubcard-img"><img src="dissem/talks.jpg" alt="Presenting at a conference with the GREEN-LOG project"></div>
         <div class="hubcard-body">
-          <span class="code">13 entries</span>
+          <span class="code">12 entries</span>
           <h3>Talks &amp; panels</h3>
           <p>Conference talks, panels and workshops on last-mile and urban logistics.</p>
           <span class="hubcard-go">View talks</span>
@@ -127,29 +210,14 @@
 
 
   <!-- ============ 1. TALKS & PANELS ============ -->
-  <!-- Pinned: WMX Europe 2026 + Retail Innovation Hub (featured pair). Add new entries at the top of the grid below. -->
+  <!-- Pinned: Retail Innovation Hub (featured). WMX Europe 2026 is under Selected appearances above.
+       Add new entries at the top of the grid below. -->
   <section class="section dissem" id="talks">
     <div class="section-head">
       <p class="eyebrow">Section 01</p>
       <h2>Talks &amp; panels</h2>
     </div>
     <div class="featured-pair" aria-label="Featured talks">
-      <article class="card card--featured">
-        <div class="top">
-          <span class="code">Featured · Panel</span>
-          <time datetime="2026-06">22–24 Jun 2026 · Athens</time>
-        </div>
-        <h3>Lockers, PUDO and beyond: the full OOH picture</h3>
-        <p class="feat-event">WMX Europe 2026 · international mail &amp; express industry conference · Grand Hyatt Athens</p>
-        <p>Panellist on locker networks, PUDO points and the full out-of-home delivery picture, representing ACS on a speaker roster spanning European postal CEOs (CTT, Omniva, Pos Malaysia) and OOH players (Bloq.it, BOX NOW, Parcel Locker Central).</p>
-        <div class="go-row">
-          <a class="go" href="https://www.wmxeurope.com/speakers/" target="_blank" rel="noopener">Speakers →</a>
-          <a class="go" href="https://www.flickr.com/photos/132876195@N06/55363017342/in/album-72177720334442106/" target="_blank" rel="noopener">Photo 1 →</a>
-          <a class="go" href="https://www.flickr.com/photos/132876195@N06/55363959106/in/album-72177720334442106/" target="_blank" rel="noopener">Photo 2 →</a>
-          <a class="go" href="https://lnkd.in/p/dgfYcin4" target="_blank" rel="noopener">LinkedIn post 1 →</a>
-          <a class="go" href="https://lnkd.in/p/dwZtDiGQ" target="_blank" rel="noopener">LinkedIn post 2 →</a>
-        </div>
-      </article>
       <article class="card card--featured">
         <div class="top">
           <span class="code">Featured · Panel</span>
@@ -168,7 +236,7 @@
 
     <div class="grid grid-2">
 
-      <article class="card">
+      <article class="card" id="alice-2026">
         <div class="top">
           <span class="code">AWARD · PITCH</span>
           <time datetime="2026-11-17">17 Nov 2026</time>
@@ -197,7 +265,7 @@
         </div>
       </article>
 
-      <article class="card">
+      <article class="card" id="civitas-2026">
         <div class="top">
           <span class="code">WORKSHOP</span>
           <time datetime="2026-09-17">17 Sep 2026</time>
@@ -424,6 +492,7 @@
   <div class="wrap">
     <span>© 2026 Panagiotis Kanellopoulos</span>
     <span>Built as a working tool, not a brochure.</span>
+    <a class="footer-link" href="workspace/index.html">Private workspace</a>
   </div>
 </footer>
 
